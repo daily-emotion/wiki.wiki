@@ -1,5 +1,5 @@
 # 🛠️ 공통사항
-- [TEAM-Convention](https://github.com/daily-emotion/wiki/wiki/Team%E2%80%90Convention)
+- [Team-Convention](https://github.com/daily-emotion/wiki/wiki/Team%E2%80%90Convention)
 - [사용자 요구사항 정의]()
 - [Wire-Frame]()
 - [Code Style]()
