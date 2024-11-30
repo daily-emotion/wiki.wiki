@@ -7,13 +7,13 @@
 - [dev branch 병합 정책]()
 - [ERD]()
 
-# 🛠️ 개인 개발
+# 🚀 개인 개발
 
-## FRONT-END
+## 🎨 FRONT-END 
 - [원지]()
 - [현우]()
 
-## BACK-END
+## 🛠️ BACK-END 
 - [현수]()
 - [광우]()
 
