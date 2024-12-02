@@ -5,7 +5,7 @@
 - [Code Style]()
 - [Git-Convention]()
 - [dev branch 병합 정책]()
-- [ERD]()
+- [ERD](https://www.erdcloud.com/d/8WQkoAtA5eubSoi4z)
 
 # 🚀 개인 개발
 
