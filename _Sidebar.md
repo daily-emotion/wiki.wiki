@@ -6,6 +6,7 @@
 - [Git-Convention]()
 - [dev branch 병합 정책]()
 - [ERD](https://www.erdcloud.com/d/8WQkoAtA5eubSoi4z)
+- [API 명세](https://github.com/daily-emotion/wiki/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 # 🚀 개인 개발
 
