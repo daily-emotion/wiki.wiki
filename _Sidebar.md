@@ -124,7 +124,7 @@
 # 📅 정기 회의
 
 ### 12월
-- [📋 1주차 정기회의 (12.02 수)](https://github.com/daily-emotion/wiki/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-%E2%80%90-12%EC%9B%94-2%EC%9D%BC-(%EC%9B%94))
+- [📋 1주차 정기회의 (12.02 월)](https://github.com/daily-emotion/wiki/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-%E2%80%90-12%EC%9B%94-2%EC%9D%BC-(%EC%9B%94))
 - [📋 2주차 정기회의 (12.)]()
 - [📋 3주차 정기회의 (12.)]()
 - [📋 4주차 정기회의 (12.)]()
@@ -152,7 +152,7 @@
 # 📆 SCRUM
 
 ### 12월
-- [🏃‍♂️ 1주차 SCRUM (12.)]()
+- [🏃‍♂️ 1주차 SCRUM (12.4 수)](https://github.com/daily-emotion/wiki/wiki/12%EC%9B%94-4%EC%9D%BC-(%EC%88%98)-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [🏃‍♂️ 2주차 SCRUM (12.)]()
 - [🏃‍♂️ 3주차 SCRUM (12.)]()
 - [🏃‍♂️ 4주차 SCRUM (12.)]()
