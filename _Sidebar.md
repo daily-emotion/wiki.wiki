@@ -153,7 +153,7 @@
 
 ### 12월
 - [🏃‍♂️ 1주차 SCRUM (12.4 수)](https://github.com/daily-emotion/wiki/wiki/12%EC%9B%94-4%EC%9D%BC-(%EC%88%98)-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [🏃‍♂️ 2주차 SCRUM (12.)]()
+- [🏃‍♂️ 2주차 SCRUM (12.11 수)](https://github.com/daily-emotion/wiki/wiki/12%EC%9B%94-11%EC%9D%BC-(%EC%88%98)-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [🏃‍♂️ 3주차 SCRUM (12.)]()
 - [🏃‍♂️ 4주차 SCRUM (12.)]()
 - [🏃‍♂️ 5주차 SCRUM (12.)]()
