@@ -3,7 +3,7 @@
 - [사용자 요구사항 정의]()
 - [Wire-Frame](https://www.figma.com/design/ydDJPk4N45jI8Hc0PEHiGU/daily-emotion?node-id=0-1&node-type=canvas&t=poDQuLJTJFaRmYpd-0)
 - [Code Style]()
-- [Git-Convention]()
+- [Git-Convention](https://github.com/daily-emotion/wiki/wiki/git%E2%80%90convention)
 - [dev branch 병합 정책]()
 - [ERD](https://www.erdcloud.com/d/8WQkoAtA5eubSoi4z)
 - [API 명세](https://github.com/daily-emotion/wiki/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
