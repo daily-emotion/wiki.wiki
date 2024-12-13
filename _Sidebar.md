@@ -125,7 +125,7 @@
 
 ### 12월
 - [📋 1주차 정기회의 (12.02 월)](https://github.com/daily-emotion/wiki/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-%E2%80%90-12%EC%9B%94-2%EC%9D%BC-(%EC%9B%94))
-- [📋 2주차 정기회의 (12.)]()
+- [📋 2주차 정기회의 (12.13 금)](https://github.com/daily-emotion/wiki/wiki/%EC%A0%95%EA%B8%B0%ED%9A%8C%EC%9D%98-%E2%80%90-12%EC%9B%94-13%EC%9D%BC-(%EA%B8%88))
 - [📋 3주차 정기회의 (12.)]()
 - [📋 4주차 정기회의 (12.)]()
 - [📋 5주차 정기회의 (12.)]()
