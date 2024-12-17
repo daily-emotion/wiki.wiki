@@ -15,7 +15,7 @@
 - [📝 OAuth 기본 흐름 (12.12)](https://github.com/daily-emotion/wiki/wiki/%ED%95%99%EC%8A%B5%EA%B8%B0%EB%A1%9D-12.12)
 - [📝 OAuth Firebase 흐름 (12.13)](https://github.com/daily-emotion/wiki/wiki/%ED%95%99%EC%8A%B5%EA%B8%B0%EB%A1%9D-12.13)
 ### 원지
-- [📝 원지-학습기록]()
+- [📝 React, Vue, Vanilla](https://github.com/daily-emotion/wiki/wiki/React,-Vue,-Vanilla-%EA%B0%81%EA%B0%81%EC%9D%98-%ED%8A%B9%EC%A7%95-(12.17))
 ### 현우
 - [📝 현우-학습기록]()
 
