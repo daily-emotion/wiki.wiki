@@ -12,7 +12,7 @@
 ### 현수
 - [📝 현수-학습기록]()
 ### 광우
-- [📝 OAuth 기본 흐름 (12.12)]()
+- [📝 OAuth 기본 흐름 (12.12)](https://github.com/daily-emotion/wiki/wiki/%ED%95%99%EC%8A%B5%EA%B8%B0%EB%A1%9D-12.12)
 - [📝 OAuth Firebase 흐름 (12.13)]()
 ### 원지
 - [📝 원지-학습기록]()
