@@ -44,7 +44,7 @@
 ### 원지
 - [📝 1주차 개발기록](https://github.com/daily-emotion/wiki/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-(12.06))
 - [📝 2주차 개발기록](https://github.com/daily-emotion/wiki/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-(12.15))
-- [📝 3주차 개발기록]()
+- [📝 3주차 개발기록](https://github.com/daily-emotion/wiki/wiki/%EC%9B%90%EC%A7%80-3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-(12.22))
 - [📝 4주차 개발기록]()
 - [📝 5주차 개발기록]()
 - [📝 6주차 개발기록]()
