@@ -110,7 +110,7 @@
 - [🌱 1주차 MENTORING (12.04)](https://github.com/daily-emotion/wiki/wiki/12%EC%9B%94-1%EC%A3%BC%EC%B0%A8-%EC%82%AC%EC%A0%84-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [🌱 2주차 MENTORING (12.09)](https://github.com/daily-emotion/wiki/wiki/12%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-(12.09))
 - [🌱 3주차 MENTORING (12.)]()
-- [🌱 4주차 MENTORING (12.)]()
+- [🌱 4주차 MENTORING (12.23)](https://github.com/daily-emotion/wiki/wiki/12%EC%9B%94-4%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-(12.23))
 - [🌱 5주차 MENTORING (12.)]()
 
 ### 1월
