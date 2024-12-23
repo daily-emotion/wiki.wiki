@@ -25,7 +25,7 @@
 ## 🎨 FRONT-END 
 ### 현우
 - [📝 1주차 개발기록 (미완)](https://github.com/daily-emotion/wiki/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-(%EB%AF%B8%EC%99%84))
-- [📝 2주차 개발기록 (미완)]()
+- [📝 2주차 개발기록 (미완)](https://github.com/daily-emotion/wiki/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%A1%9D-(%EB%AF%B8%EC%99%84))
 - [📝 3주차 개발기록 (미완)]()
 - [📝 4주차 개발기록 (미완)]()
 - [📝 5주차 개발기록]()
