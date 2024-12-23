@@ -1,6 +1,6 @@
 ## 레이어 기반 폴더 구조 (Layer-Based Architecture)
 
-이 프로젝트에서는 **레이어 기반 폴더 구조 (Layer-Based Architecture)**가 적용되었습니다.
+이 프로젝트에서는 **레이어 기반 폴더 구조 (*Layer-Based Architecture*)**가 적용되었습니다.
 
 - 레이어 기반 폴더 구조(*Layer-Based Architecture*)는 애플리케이션의 역할과 책임에 따라 폴더와 파일을 분리하는 방식입니다.
 - **레이어 (Layer)**를 기반으로 설계되며, UI, 상태 관리, API 호출, 비즈니스 로직 등 각 레이어를 독립적으로 나누어 관리합니다.
