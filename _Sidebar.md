@@ -7,7 +7,7 @@
 - [dev branch 병합 정책]()
 - [ERD](https://www.erdcloud.com/d/8WQkoAtA5eubSoi4z)
 - [API 명세](https://github.com/daily-emotion/wiki/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [[FE]프로젝트 폴더 및 컴포넌트 구조](https://github.com/daily-emotion/wiki/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8F%B4%EB%8D%94-%EB%B0%8F-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B5%AC%EC%A1%B0-(Front%E2%80%90End))
+- [[FE] 프로젝트 폴더 및 컴포넌트 구조](https://github.com/daily-emotion/wiki/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8F%B4%EB%8D%94-%EB%B0%8F-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EA%B5%AC%EC%A1%B0-(Front%E2%80%90End))
 
 # ✏ 학습 기록
 ### 현수
