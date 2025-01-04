@@ -66,7 +66,7 @@
 ### 현수
 - [📝 1주차 개발기록](https://github.com/daily-emotion/wiki/wiki/%ED%98%84%EC%88%98%E2%80%90-1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 - [📝 2주차 개발기록](https://github.com/daily-emotion/wiki/wiki/%ED%98%84%EC%88%98-2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
-- [📝 3주차 개발기록]()
+- [📝 3주차 개발기록](https://github.com/daily-emotion/wiki/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%ED%98%84%EC%88%98)
 - [📝 4주차 개발기록]()
 - [📝 5주차 개발기록]()
 - [📝 6주차 개발기록]()
