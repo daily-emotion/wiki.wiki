@@ -116,7 +116,7 @@
 
 ### 1월
 - [🌱 6주차 MENTORING (01.06)](https://github.com/daily-emotion/wiki/wiki/1%EC%9B%94-6%EC%A3%BC%EC%B0%A8-MENTORING(01.06))
-- [🌱 7주차 MENTORING (01.)]()
+- [🌱 7주차 MENTORING (01.13)](https://github.com/daily-emotion/wiki/wiki/1%EC%9B%94-13%EC%9D%BC-(%EC%9B%94)-%EB%A9%98%ED%86%A0%EB%A7%81%EC%9D%BC%EC%A7%80)
 - [🌱 8주차 MENTORING (01.)]()
 - [🌱 9주차 MENTORING (01.)]()
 
