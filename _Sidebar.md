@@ -2,6 +2,7 @@
 - [Team-Convention](https://github.com/daily-emotion/wiki/wiki/Team%E2%80%90Convention)
 - [사용자 요구사항 정의]()
 - [Wire-Frame](https://www.figma.com/design/ydDJPk4N45jI8Hc0PEHiGU/daily-emotion?node-id=0-1&node-type=canvas&t=poDQuLJTJFaRmYpd-0)
+- [Design](https://www.figma.com/design/qzHowhGyxTlnoJgL4GFkm5/Daily-Emotion_Design?node-id=0-1&p=f&t=oPX2AxO0elwXaGnr-0)
 - [Code Style]()
 - [Git-Convention](https://github.com/daily-emotion/wiki/wiki/git%E2%80%90convention)
 - [dev branch 병합 정책]()
